@@ -1,0 +1,29 @@
+{
+  "name": "myjs",
+  "version": "1.0.2",
+  "workspaces": [
+    "modules/*/*",
+    "modules/*/*/*"
+  ],
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "rudra": "rudra",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "volta": {
+    "node": "24.14.0",
+    "yarn": "1.22.22"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {},
+  "devDependencies": {
+    "lerna": "^9.0.7"
+  }
+}

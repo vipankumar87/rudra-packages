@@ -1,0 +1,23 @@
+{
+    "name": "@rudra/cli",
+    "version": "1.0.0",
+    "description": "Rudra CLI",
+    "license": "Apache-2.0",
+    "main": "src/index.js",
+    "bin": {
+        "rudra": "./bin/index.js"
+    },
+    "files": [
+        "bin",
+        "src",
+        "README.md"
+    ],
+    "scripts": {
+        "test": "node ./bin/index.js --help"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/rudra/rudra.git",
+        "directory": "modules/core/cli"
+    }
+}
